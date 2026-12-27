@@ -1,5 +1,7 @@
 # Sprite Packer + Hitbox Lite — Open-Core 2D Atlas Starter (MIT)
 
+<p align="center"><a href="https://p054007089.itch.io/sprite-packer-hitbox-godot4-studio"><img src="https://img.itch.zone/aW1nLzM1MDM1MDI5LmdpZg==/original/BZmrSZ.gif" alt="Sprite Packer + Pivot / Hitbox Editor preview" width="520" /></a></p>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 [![Python: 3.9+ stdlib](https://img.shields.io/badge/Python-3.9%2B_zero_deps-blue.svg)](#lite-vs-pro)
 
