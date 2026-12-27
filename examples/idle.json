@@ -1,0 +1,134 @@
+{
+  "format": "spritepacker-1",
+  "image": "idle.png",
+  "size": {
+    "w": 128,
+    "h": 128
+  },
+  "settings": {
+    "padding": 1,
+    "extrude": 0,
+    "trim": false,
+    "pot": true,
+    "max_size": 2048
+  },
+  "frames": [
+    {
+      "name": "idle_00",
+      "anim": "idle",
+      "index": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "trim": {
+        "x": 0,
+        "y": 0
+      },
+      "source": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 24,
+        "y": 47
+      },
+      "duration": 1,
+      "hitboxes": [],
+      "hurtboxes": []
+    },
+    {
+      "name": "idle_01",
+      "anim": "idle",
+      "index": 1,
+      "rect": {
+        "x": 49,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "trim": {
+        "x": 0,
+        "y": 0
+      },
+      "source": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 24,
+        "y": 47
+      },
+      "duration": 1,
+      "hitboxes": [],
+      "hurtboxes": []
+    },
+    {
+      "name": "idle_02",
+      "anim": "idle",
+      "index": 2,
+      "rect": {
+        "x": 0,
+        "y": 49,
+        "w": 48,
+        "h": 48
+      },
+      "trim": {
+        "x": 0,
+        "y": 0
+      },
+      "source": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 24,
+        "y": 47
+      },
+      "duration": 1,
+      "hitboxes": [],
+      "hurtboxes": []
+    },
+    {
+      "name": "idle_03",
+      "anim": "idle",
+      "index": 3,
+      "rect": {
+        "x": 49,
+        "y": 49,
+        "w": 48,
+        "h": 48
+      },
+      "trim": {
+        "x": 0,
+        "y": 0
+      },
+      "source": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 24,
+        "y": 47
+      },
+      "duration": 1,
+      "hitboxes": [],
+      "hurtboxes": []
+    }
+  ],
+  "animations": [
+    {
+      "name": "idle",
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        "idle_00",
+        "idle_01",
+        "idle_02",
+        "idle_03"
+      ]
+    }
+  ]
+}
